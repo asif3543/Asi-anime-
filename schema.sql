@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS posts(id INTEGER PRIMARY KEY AUTOINCREMENT,name TEXT,image TEXT,category TEXT,genres TEXT,year TEXT,synopsis TEXT,updated INTEGER DEFAULT 0);
+CREATE TABLE IF NOT EXISTS episodes(id INTEGER PRIMARY KEY AUTOINCREMENT,post_id INTEGER,season TEXT,ep TEXT,dl_link TEXT,play_link TEXT,quality TEXT);
+CREATE TABLE IF NOT EXISTS settings(k TEXT PRIMARY KEY,v TEXT);
+CREATE INDEX IF NOT EXISTS idx_episodes_post ON episodes(post_id);
+CREATE INDEX IF NOT EXISTS idx_posts_updated ON posts(updated DESC,id DESC);
