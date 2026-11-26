@@ -1,0 +1,8 @@
+name = "asi-api"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "asi-anime-db"
+database_id = "6400e74d-a37b-4995-8daa-da1c379bbf91"
